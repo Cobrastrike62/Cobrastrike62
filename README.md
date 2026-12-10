@@ -4,7 +4,7 @@
 
 ---
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=600&lines=Offensive+Security+%C2%B7+Defensive+Engineering;Red+%2B+Blue+%7C+CySA%2B+%7C+CISSP+in+progress;Breaking+things+to+learn+how+to+protect+them" alt="Offensive Security · Defensive Engineering" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=600&lines=Offensive+Security+%C2%B7+Defensive+Engineering;Red+%2B+Blue+%7C+CySA%2B;Breaking+things+to+learn+how+to+protect+them" alt="Offensive Security · Defensive Engineering" /></a>
 
 📍 Chicago, IL &nbsp;|&nbsp; 🗣️ English
 
