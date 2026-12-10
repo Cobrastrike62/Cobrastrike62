@@ -18,8 +18,8 @@
 
 Security practitioner working both sides. I break things in Hack The Box labs, then build the detections and hardening that would have stopped me.
 
-- 🎓 **Current focus:** CISSP prep, privilege escalation methodology, WiFi/BLE attacks on ESP32
-- 🏅 **Certs:** CompTIA CySA+ · CISSP (in progress)
+- 🎓 **Current focus:** Privilege escalation methodology, WiFi/BLE attacks on ESP32
+- 🏅 **Certs:** CompTIA CySA+
 - 🎯 **Goal:** build offensive tooling that makes defenders better
 - 🧪 **On this GitHub:**
   - 🛠️ Post-exploitation tooling: loot collection and credential-reuse testing
@@ -57,20 +57,10 @@ Security practitioner working both sides. I break things in Hack The Box labs, t
 <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white" alt="Nmap" />
-<img src="https://img.shields.io/badge/BloodHound-B31B1B?style=for-the-badge&logoColor=white" alt="BloodHound" />
-<img src="https://img.shields.io/badge/Hashcat-1E1E1E?style=for-the-badge&logo=hashcat&logoColor=white" alt="Hashcat" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-<br/>
-<!-- Defense -->
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/OpenVAS-66C430?style=for-the-badge&logoColor=white" alt="OpenVAS" />
-<img src="https://img.shields.io/badge/OpenCanary-2F81F7?style=for-the-badge&logoColor=white" alt="OpenCanary" />
 <br/>
 <!-- Languages -->
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logoColor=white" alt="PowerShell" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 
 </div>
